@@ -3,12 +3,17 @@
   "owner": {
     "name": "Scott Martin"
   },
-  "description": "Claude plugins for residential real estate agents.",
+  "description": "Claude plugins for residential real estate agents and everyday life.",
   "plugins": [
     {
       "name": "realtor-pipeline",
       "source": "./plugins/realtor-pipeline",
       "description": "Assistant agents for residential real estate agents: lead replies, qualification, nurture, buyer consultations, home search, CMAs, listing copy, seller reports, offers, contract deadlines, and repair requests."
+    },
+    {
+      "name": "everyday-life",
+      "source": "./plugins/everyday-life",
+      "description": "Simple helpers for daily life: plan your week, meals and grocery list, message replies, plain-English explanations of letters and bills, and decisions."
     }
   ]
 }
