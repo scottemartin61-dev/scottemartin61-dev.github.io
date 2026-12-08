@@ -1,6 +1,6 @@
 # Everyday Life
 
-Five simple helpers for daily life. You don't need to type commands; just talk normally.
+Simple helpers for daily life. You don't need to type commands; just talk normally.
 
 | Skill | Say something like… | You get |
 |---|---|---|
@@ -9,6 +9,7 @@ Five simple helpers for daily life. You don't need to type commands; just talk n
 | `quick-reply` | "Help me reply to this" + paste the message | A short and a longer reply to copy |
 | `explain-this` | "What does this mean?" + a letter or bill | Plain-English summary + what to do and by when |
 | `help-me-decide` | "Should I…?" | A simple comparison and a clear recommendation |
+| `workout-plan` | "Give me workouts for the week" | Exercises, sets and reps, and a how-to video for each |
 
 ## Install (Claude Code or Cowork)
 
