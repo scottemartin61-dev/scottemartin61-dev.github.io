@@ -1,0 +1,10 @@
+{
+  "name": "everyday-life",
+  "displayName": "Everyday Life",
+  "version": "0.1.0",
+  "description": "Simple helpers for daily life: plan your week, plan meals and a grocery list, reply to messages, explain confusing letters and bills, and make decisions.",
+  "author": {
+    "name": "Scott Martin"
+  },
+  "keywords": ["personal", "planning", "meals", "writing", "decisions"]
+}
